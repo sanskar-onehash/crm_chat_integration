@@ -89,7 +89,7 @@ def mark_as_read(room: str):
         room (str): Room's name.
     """
     frappe.enqueue(
-        "chat.utils.update_room", room=room, is_read=1, update_modified=False
+        "crm_chat_integration.utils.update_room", room=room, is_read=1, update_modified=False
     )
 
 
